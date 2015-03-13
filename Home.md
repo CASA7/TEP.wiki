@@ -1,6 +1,4 @@
 Welcome to the TEP wiki!
 
-Attach useful references...
-
-And add links to online resources
+Documents go into the [DropBox Folder](https://www.dropbox.com/home/CASA7)
 
