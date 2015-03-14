@@ -1,4 +1,6 @@
 Welcome to the TEP wiki!
 
-Documents go into the [DropBox Folder](https://www.dropbox.com/home/CASA7)
+Add links to the Online References page
+
+Upload documents into the [DropBox Folder](https://www.dropbox.com/home/CASA7)
 
