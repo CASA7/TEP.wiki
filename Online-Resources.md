@@ -15,3 +15,6 @@ http://openweathermap.org/api
 ### Non-interactive Flooding references:
 
 [Hampshire Flooding Presentation](https://docs.google.com/file/d/0BxbPEpvO6YBJVTBtNmgySWtKam8/edit?pli=1)
+
+### The map style 
+https://snazzymaps.com/style/7977/austin-pres
